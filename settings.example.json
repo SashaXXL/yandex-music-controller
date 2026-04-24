@@ -1,0 +1,21 @@
+{
+  "theme": "light",
+  "custom_theme_mode": "light",
+  "custom_colors": {
+    "primary": "#ff8a5b",
+    "secondary": "#6693ff"
+  },
+  "resolution": "1000x700",
+  "ui_scale": 100,
+  "compact_mode": false,
+  "show_descriptions": true,
+  "animations": true,
+  "highlight_duplicates": true,
+  "remember_settings_section": true,
+  "open_settings_on_start": false,
+  "launch_on_startup": false,
+  "start_in_tray": true,
+  "allow_combinations": true,
+  "show_bind_hints": true,
+  "last_section": "general"
+}

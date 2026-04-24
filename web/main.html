@@ -1,0 +1,127 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yandex Music Controller</title>
+    <meta name="theme-color" content="#1f1b17" id="themeColorMeta">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="icon" type="image/x-icon" href="assets/app-icon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <header class="topbar">
+            <div class="brand-pill">
+                <img class="brand-logo" src="assets/favicon.png" alt="Логотип">
+                <div class="brand-copy">
+                    <p class="brand-name">Yandex Music Controller</p>
+                    <p class="brand-subtitle">Горячие клавиши и настройки в одном окне</p>
+                </div>
+            </div>
+            <div class="topbar-actions">
+                <span class="topbar-note">Рабочая версия</span>
+                <button class="ghost-button" id="openSettingsButton" type="button">Настройки</button>
+            </div>
+        </header>
+
+        <section class="dashboard">
+            <section class="workspace-card">
+                <div class="intro-row">
+                    <div class="intro-copy">
+                        <h1>Простой центр управления горячими клавишами</h1>
+                        <p class="hero-text">
+                            Меняйте бинды прямо в списке, быстро возвращайтесь к стандарту и открывайте дополнительные
+                            настройки только тогда, когда они действительно нужны.
+                        </p>
+                    </div>
+
+                    <div class="hero-badges">
+                        <span class="hero-tag">6 действий</span>
+                        <span class="hero-tag">Бинды в один клик</span>
+                        <span class="hero-tag">Темы и размер окна</span>
+                    </div>
+                </div>
+
+                <section class="table-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <p class="eyebrow">Список действий</p>
+                            <h2>Горячие клавиши</h2>
+                        </div>
+                        <p class="panel-caption">
+                            Нажмите на бинд справа, чтобы назначить новую клавишу или комбинацию.
+                        </p>
+                    </div>
+
+                    <div class="table-head">
+                        <span>Действие</span>
+                        <span>Бинд</span>
+                    </div>
+                    <div class="actions-list" id="actionsList"></div>
+                </section>
+            </section>
+
+            <aside class="side-panel">
+                <div class="hero-preview">
+                    <span class="preview-label">Текущая конфигурация</span>
+                    <strong class="preview-title" id="themeBadge">Светлая тема</strong>
+                    <span class="preview-meta" id="resolutionBadge">1000 x 700</span>
+                </div>
+
+                <button class="primary-button" id="resetDefaultsButton" type="button">
+                    Вернуть бинды по умолчанию
+                </button>
+
+                <div class="status-card" id="statusCard">
+                    <span class="status-dot"></span>
+                    <span id="statusText">Загрузка конфигурации...</span>
+                </div>
+
+                <div class="side-note">
+                    Основной экран стал проще: список действий всегда перед глазами, а настройки вынесены в отдельную
+                    панель, чтобы не перегружать рабочую область.
+                </div>
+            </aside>
+        </section>
+    </main>
+
+    <div class="settings-overlay" id="settingsOverlay" hidden></div>
+
+    <aside class="settings-drawer" id="settingsDrawer" aria-hidden="true">
+        <div class="settings-shell">
+            <div class="settings-sidebar">
+                <div class="settings-brand">
+                    <img class="settings-brand-logo" src="assets/favicon.png" alt="Логотип">
+                    <div>
+                        <p class="settings-brand-title">Настройки</p>
+                        <p class="settings-brand-text">Разделы слева, детали справа.</p>
+                    </div>
+                </div>
+
+                <nav class="settings-nav" id="settingsNav"></nav>
+
+                <div class="settings-side-note">
+                    Здесь собраны тема, размер окна, плотность интерфейса и правила захвата клавиш.
+                </div>
+            </div>
+
+            <div class="settings-content">
+                <div class="settings-header">
+                    <div>
+                        <p class="settings-eyebrow">Раздел настроек</p>
+                        <h2 id="settingsTitle">Основные</h2>
+                        <p id="settingsDescription">Размер окна, стартовое поведение и базовые параметры интерфейса.</p>
+                    </div>
+                    <button class="close-button" id="closeSettingsButton" type="button">Закрыть</button>
+                </div>
+
+                <div class="settings-body" id="settingsBody"></div>
+            </div>
+        </div>
+    </aside>
+
+    <script type="text/javascript" src="/eel.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

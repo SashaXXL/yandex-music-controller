@@ -1,0 +1,8 @@
+{
+  "toggle_window": "Numpad*",
+  "volume_up": "Numpad+",
+  "volume_down": "Numpad-",
+  "next_track": "PgUp",
+  "previous_track": "PgDn",
+  "toggle_playback": "End"
+}
